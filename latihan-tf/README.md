@@ -44,20 +44,19 @@ Dataset **tidak disertakan** di repositori ini. Unduh sendiri dari [halaman Kagg
 
 Akurasi pada 140 gambar data test:
 
-| Model | Akurasi test |
-|-------|-------------:|
-| CNN dari nol | 60,71% |
-| MobileNetV2 | _isi setelah dijalankan_ |
-| MobileNetV2 + fine-tuning | _isi setelah dijalankan_ |
+| Model | Akurasi test | Gambar benar (dari 140) |
+|-------|-------------:|------------------------:|
+| CNN dari nol | 59,29% | 83 |
+| MobileNetV2 | 92,14% | 129 |
+| MobileNetV2 + fine-tuning | 90,71% | 127 |
 
-Confusion matrix CNN dari nol (baris = aktual, kolom = prediksi):
+![Perbandingan akurasi](hasil_perbandingan.png)
 
-|            | Prediksi cats | Prediksi dogs |
-|------------|--------------:|--------------:|
-| Aktual cats | 42 | 28 |
-| Aktual dogs | 27 | 43 |
+Analisis singkat:
 
-Akurasi CNN dari nol hanya sedikit di atas tebakan acak (50%). Penyebabnya bukan kualitas data, melainkan jumlah data yang kecil dan model yang dilatih tanpa pengetahuan awal. Angka bisa berbeda antar-run karena inisialisasi acak dan perbedaan lingkungan.
+- **Transfer learning meningkatkan akurasi sekitar 33 poin persentase.** CNN dari nol hanya sedikit di atas tebakan acak (50%) karena datanya kecil (446 gambar latih) dan modelnya belajar tanpa pengetahuan awal. MobileNetV2 sudah mengenali bentuk, tekstur, dan wajah hewan dari ImageNet, sehingga hanya perlu belajar memisahkan kucing dan anjing.
+- **Fine-tuning tidak memberi peningkatan.** Selisih 92,14% dan 90,71% hanya 2 gambar dari 140. Dengan data test sekecil ini, selisih tersebut masih dalam rentang variasi antar-run, jadi belum cukup untuk menyimpulkan bahwa fine-tuning merugikan. Yang bisa disimpulkan, pada dataset ini fine-tuning tidak terbukti lebih baik daripada melatih lapisan akhir saja.
+- Angka bisa sedikit berbeda antar-run karena inisialisasi acak dan perbedaan lingkungan.
 
 ## Cara menjalankan
 
