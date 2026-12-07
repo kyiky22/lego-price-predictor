@@ -26,6 +26,8 @@ Dataset `sets.csv` diambil dari Kaggle:
 
 Folder `Klasifikasi Binner`, `Klasifikasi Multiclass`, dan `Klasifikasi Multilabel` berisi analisis dan pemodelan untuk tiga jenis tugas klasifikasi.
 
+Selain itu, folder `latihan-tf` berisi latihan klasifikasi gambar (kucing vs anjing) dengan TensorFlow. Penjelasan lengkapnya ada di [`latihan-tf/README.md`](latihan-tf/README.md).
+
 ## Daftar Dataset
 
 ### A. Klasifikasi Biner (Binary Classification)
@@ -52,11 +54,18 @@ Folder `Klasifikasi Binner`, `Klasifikasi Multiclass`, dan `Klasifikasi Multilab
 | 2 | Genre Classification Dataset IMDb | [Kaggle](https://www.kaggle.com/datasets/hijest/genre-classification-dataset-imdb) | Data disertakan |
 | 3 | Multi-Label Classification Dataset | [Kaggle](https://www.kaggle.com/datasets/shivanandmn/multilabel-classification-dataset) | Data disertakan |
 
+### D. Klasifikasi Gambar (Image Classification)
+
+| No | Dataset | Sumber | Keterangan |
+|----|---------|--------|------------|
+| 1 | Cats and Dogs image classification (Samuel Cortinhas) | [Kaggle](https://www.kaggle.com/datasets/samuelcortinhas/cats-and-dogs-image-classification) | Folder `latihan-tf`. CNN dari nol dan transfer learning MobileNetV2. Data tidak disertakan, perlu diunduh sendiri |
+
 ## Cara Menjalankan
 
 1. Clone repository ini.
 2. Untuk dataset yang tidak disertakan, unduh dari tautan Kaggle di atas, lalu letakkan CSV-nya di folder notebook yang bersangkutan.
 3. Pasang library: `pip install pandas numpy matplotlib seaborn scikit-learn jupyter`
+   Khusus folder `latihan-tf`, tambahkan juga: `pip install tensorflow pillow`
 4. Jalankan `jupyter lab`, buka notebook, lalu **Run All** dari sel pertama.
 
 ## Catatan
