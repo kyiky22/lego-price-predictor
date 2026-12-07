@@ -1,0 +1,15 @@
+# dataset (terlalu besar untuk GitHub)
+train/
+test/
+data/
+
+# model hasil training
+*.keras
+*.h5
+
+# lingkungan & cache
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
